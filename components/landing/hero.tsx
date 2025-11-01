@@ -18,7 +18,7 @@ export function Hero() {
             </div>
             
             <h1 className="bg-gradient-to-r from-violet-600 via-purple-600 to-pink-600 bg-clip-text text-transparent">
-              Un planning partagé qui simplifie la vie des familles
+              Un planning partagé qui simplifie la vie des parents séparés
             </h1>
             
             <p className="text-slate-600 max-w-xl">
@@ -44,7 +44,7 @@ export function Hero() {
                 ))}
               </div>
               <div>
-                <p className="text-slate-900 font-semibold">Rejoint par 2,500+ familles</p>
+                <p className="text-slate-900 font-semibold">Rejoint par 2,500+ parents séparés</p>
                 <div className="flex items-center gap-1 text-yellow-500">
                   {[1, 2, 3, 4, 5].map((i) => (
                     <span key={i}>★</span>

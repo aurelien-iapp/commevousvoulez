@@ -51,7 +51,7 @@ export function Features() {
             </span>
           </h2>
           <p className="text-slate-600">
-            Des fonctionnalités pensées pour les familles modernes qui veulent se concentrer sur l'essentiel : le bien-être de leurs enfants.
+            Des fonctionnalités pensées pour les parents séparés qui veulent se concentrer sur l'essentiel : le bien-être de leurs enfants.
           </p>
         </div>
         

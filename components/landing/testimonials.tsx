@@ -32,7 +32,7 @@ export function Testimonials() {
           <h2 className="mb-4">
             Ce que disent les{" "}
             <span className="bg-gradient-to-r from-violet-600 to-purple-600 bg-clip-text text-transparent">
-              familles
+              parents séparés
             </span>
           </h2>
           <p className="text-slate-600">

@@ -1,7 +1,7 @@
 const stats = [
   {
     value: "2,500+",
-    label: "Familles actives",
+    label: "Parents séparés actifs",
     gradient: "from-violet-600 to-purple-600"
   },
   {
